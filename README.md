@@ -1,2 +1,8 @@
 # GFA-BASIC-Atari-midi-programs
-A few midi apps I programmed in GFA BASIC for the Atari ST in the 1990s
+A few MIDI apps I programmed in GFA BASIC for the Atari ST in the 1990s.
+
+These are old Atari ST / GFA BASIC programs I wrote in the 1990s. I’m sharing them for historical interest and for anyone who may find them useful. They are provided as-is, with no support promised. They were on a CD-R I found in my garage. Unfortunately my Atari ST was lost in a house fire 12 years ago, but it had sat unused in my attic since the mid 1990s as I had moved to Macs for my music creation and production work. I got a nostalgic rush running these old programs in the Hatari emulator on my Mac. 
+
+The first program I am putting here is one I call the "S900 Companion" which was my most involved project; a graphic editor for Akai S900 programs (not samples!). There's a separate readme with some notes in its folder. I have several other programs I will upload at some point in the future (they may already be here depending on when you're reading this). I never released the S900 Companion, or most of the few other programs I wrote, into the wild - although I must have been planning to, since I wrote fairly long manuals for them! I'm not sure why I didn't release them - probably because I was a working musician that saw the Atari platform die off, moved to the Mac, and got busy making music.
+
+I made this github account to share these apps only after prodding from some on the Atari ST Musicians Facebook group. I was entirely self-taught as a programmer and learned mostly through experimentation, books, and advice from users on CompuServe, GEnie, and Usenet. Anyone exploring the source code should keep that in mind! Unfortunately I forgot everything I ever knew about GFA, so the code is almost gibberish to me - please don't ask me to explain any of it; I won't be able to!
